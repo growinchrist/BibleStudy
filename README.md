@@ -1,1 +1,4 @@
-# BibleStudy -
+- [申命記](https://growinchrist.github.io/BibleStudy/Deuteronomy)
+- [馬太福音](https://growinchrist.github.io/BibleStudy/Matthew)
+- [路加福音](https://growinchrist.github.io/BibleStudy/Luke)
+- [希伯來書](https://growinchrist.github.io/BibleStudy/Hebrews)
